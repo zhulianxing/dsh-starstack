@@ -1,0 +1,16 @@
+{
+  "name": "dsh-starstack",
+  "version": "0.1.0",
+  "description": "DSH 插件：starstack.store IPFS 一键发布 — 上传/pin/健康检查/集群节点",
+  "type": "module",
+  "main": "mcp-server.js",
+  "files": [
+    "cordis.yml",
+    "mcp-server.js",
+    "README.md"
+  ],
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "ipfs"],
+  "author": "zhulianxing",
+  "license": "MIT",
+  "dsh.bundle.patch": "./cordis.yml"
+}
